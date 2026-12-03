@@ -1,7 +1,17 @@
-# The world in one page — 3 December 2026
+# world-news-2026-12-03
 
-Entry for the make.fun bounty [Sum up 3 December's world news in one image](https://make.fun/bounty/news-image-20261203).
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/bpetty865-hash/world-news-2026-12-03/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/bpetty865-hash/world-news-2026-12-03/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-`poster.html` is the front page (rendered to `entry.png` with headless Chrome at 1024x1024); `main.ts` copies it to `/output/entry.png`.
+A one-page front page summing up the world news of Thursday 3 December 2026: the Houthi missile over Riyadh and oil, Kim Jong Un leaving China, Russian strikes on Ukraine, India's women's-quota vote, Indonesia's rare-earth find, the Fort Hood execution, UN famine warnings and the dollar/yen. `poster.html` is rendered to `entry.png` (1024x1024) with headless Chrome; `main.ts` copies it to `/output/entry.png`.
 
-    mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=g8xmksnv&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
